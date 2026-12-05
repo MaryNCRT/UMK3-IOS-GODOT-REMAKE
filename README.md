@@ -129,6 +129,14 @@ mistakes are more instructive than the successes.
 
 ---
 
+## Support MaryNCRT Projects
+
+This project is part of **MaryNCRT Projects**: free, open-source native PC ports of classic games, built through clean-room reverse engineering. Everything is and always will be free.
+
+If you would like to help, you can support the work on Patreon: **[patreon.com/MaryNCRTProjects](https://www.patreon.com/cw/MaryNCRTProjects)**
+
+Contributions fund research and reverse engineering, new ports and features, the preservation of games from discontinued platforms, and the maintenance of the ports already released, including the AI tools used in development, which shortens the wait between updates. Supporters are acknowledged in [SPONSORS.md](https://github.com/MaryNCRT/.github/blob/main/SPONSORS.md), only with their permission.
+
 ## Legal
 
 *Ultimate Mortal Kombat 3* and all related assets are the property of their
